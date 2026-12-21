@@ -51,14 +51,15 @@ English and Russian. The game takes the language of the browser; the last line o
 
 Working with a coding agent? Start with [AGENTS.md](AGENTS.md). If your tool does not load it automatically, attach it as project instructions.
 
-```
+```sh
 npm install
-npm run dev      # the game at http://localhost:5173/
-npm run build    # the build in dist/
+npm run dev            # the game at http://localhost:5173/
+npm run lint           # ESLint checks on src/ and tests/
 npm run test:coverage  # unit tests and the 100% game logic coverage check
+npm run build          # production build in dist/
 ```
 
-Changes reach `master` through a pull request. GitHub checks the tests, 100% game logic coverage per file, and the build. After merge, those checks run on `master` before GitHub Pages updates the live game at the same URL.
+Changes reach `master` through a pull request. GitHub checks lint, unit tests, 100% game logic coverage per file, and the build. After merge, those checks run on `master` before GitHub Pages updates the live game at the same URL.
 
 The pictures of this page are made from the game itself: `npm run build:gym && node tools/readme.mjs`.
 
